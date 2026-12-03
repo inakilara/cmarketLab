@@ -25,11 +25,11 @@ All data is Binance.
 | Source | Window | Used for |
 |---|---|---|
 | Binance BTCUSDT daily klines, public API (`cmarketlab.data.btc_daily("spliced")`, cached in `cache/`): USDT-M perpetual from 2019-09-08, spot before it; volume from spot throughout | 2017-08-17 → 2026-11-23 | BTC price, price-action features, targets |
-| Binance USDT perps, 897 symbols, daily from hourly (vendor; shared-data `binance-perps-1h`) | 2021-09 → 2026-09-30 | market features |
+| Binance USDT perps, 897 symbols, daily from hourly (`binance-perps-1h`) | 2021-09 → 2026-09-30 | market features |
 
 **Cross-checks.**
 
-- The API's BTCUSDT perpetual close matches the vendor file's BTC exactly on all 1,835 common days.
+- The API's BTCUSDT perpetual close matches the perps file's BTC exactly on all 1,835 common days.
 - Spot differs from the perpetual by a median of 0.05 %.
 
 **Crypto universe**, each day:
@@ -207,7 +207,7 @@ and `tradingview/leverage_cycle_pane.pine` (the two leverage lines with threshol
     of the 90-day change with the full measure.
   - The same two top-zone episodes (starting 2024-12-03 and 2025-07-19).
   - 128 top-zone days instead of 106, with a 180-day hit rate of 75 % instead of 84 %.
-- **Data source:** TradingView's open-interest history comes from its own feed, not vendor, so readings near a
+- **Data source:** TradingView's open-interest history comes from its own feed, not from the perps file, so readings near a
   threshold can differ by a day or two.
 
 ## Code added to the package

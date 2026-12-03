@@ -68,7 +68,7 @@ It holds about 50 coins at the end of 2021 and 450 in 2026. Robustness checks us
   paid by longs). A short earns the negative.
 - Funding is therefore part of every factor's return, not only the funding factors'. The "price only" variant
   removes it.
-- Data: the vendor Binance perps file, 2021-09 → 2026-10-01, built into daily bars.
+- Data: the Binance perps file, 2021-09 → 2026-10-01, built into daily bars.
 
 **Portfolios** (`cmarketlab.factors.quantile_portfolios`):
 - At each close t, eligible coins are ranked on the signal into 10 deciles (1 = lowest). At least 5 coins per

@@ -26,7 +26,7 @@ bottoms beyond study 01's leverage rule?
 
 - **Data:** all Binance, the same as study 01.
   - BTC daily price from the public API.
-  - Market panels from the vendor perps file, 2021-12 → 2026-09.
+  - Market panels from the Binance perps file, 2021-12 → 2026-09.
   - Same crypto universe: 140–490 coins a day, no TradFi or index perps.
 - **Targets:** the same as study 01, built with `cmarketlab.labels.cycle_targets`.
   - Bottom near, on bear days: the lowest low of the next *h* days is within 15 % of the close.

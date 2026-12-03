@@ -2,7 +2,7 @@
 
 All Binance. BTC price (features and targets): Binance BTCUSDT daily from the public API, USDT-M perpetual from
 2019-09-08 and spot before it, back to 2017-08-17 (cmarketlab.data.btc_daily, "spliced"); BTC volume from spot.
-Market features: all crypto perps in the Binance perps file (vendor, 2021-09 onward; TradFi and index perps
+Market features: all crypto perps in the Binance perps file (2021-09 onward; TradFi and index perps
 excluded, >= 60 days listed, >= $1M median daily volume).
 """
 import numpy as np

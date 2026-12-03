@@ -35,7 +35,7 @@ research/NN_project/
 
   The analysis folder keeps only what is specific to that question: its parameters, the glue, the write-up.
 - **No look-ahead.** Indicators and signals use trailing data only; state the in-sample / out-of-sample split.
-- **Data:** read `<data-dir>\` in place (read-only); derived data goes to `cmarketLab/cache/`
+- **Data:** read `<data-dir>/` in place (read-only); derived data goes to `cmarketLab/cache/`
   or the analysis's `reports/`.
 - **Run** from the repository root: `.venv\Scripts\python.exe research\NN_project\MM_part\run.py`.
 - When a project starts, add its row to the table above; update its status as parts finish.

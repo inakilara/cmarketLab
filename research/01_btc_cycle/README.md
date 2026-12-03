@@ -74,7 +74,7 @@ The rules are implemented in `cmarketlab.indicators.cycle.leverage_cycle`. The T
 
 ## Shared setup
 
-- **Data:** Binance only (vendor perps file, Binance API) plus FRED.
+- **Data:** Binance only (hourly perps file, Binance API) plus FRED.
 - **Targets:** `cmarketlab.labels.cycle_targets`.
 - **Tests:** `cmarketlab.evaluation.feature_tests` (direction-signed AUC, circular-shift p, halves).
 - **Running:** each part has its own `features.py` and `run.py`, run from the repository root, for example:

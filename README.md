@@ -36,4 +36,14 @@ vol = ind.realised_vol(panel(df, "close"))                    # 30-day annualise
 carry = ind.annualised_funding(funding_per_hour(df), 24 * 7)  # trailing 7-day funding, per year
 ```
 
-Data is read in place from `<data-dir>\` (read-only).
+## Data
+
+No data ships with the repository. The package reads one long Parquet table of Binance USD-M perpetuals, hourly,
+from `$CMARKETLAB_SHARED_DATA/binance-perps-1h/binance_perps_1h.parquet` (see `cmarketlab/paths.py`). Provide your
+own; Binance's public futures API and data.binance.vision cover prices, funding and open interest
+(`cmarketlab/data/binance.py` fetches from the API).
+
+- **Columns:** `symbol` (base asset, e.g. `BTC`), `date` (UTC), `open`, `high`, `low`, `close`, `volume`,
+  `open_interest`, `funding_rate`, `est_funding_rate`, `long_liquidations`, `short_liquidations`, `marketcap`.
+  Fields a symbol lacks are NaN.
+- Derived data goes to `cache/` (git-ignored).

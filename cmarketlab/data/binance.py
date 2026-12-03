@@ -90,7 +90,7 @@ def klines(symbol: str, interval: str = "1d", market: str = "spot", refresh: boo
 def btc_daily(market: str = "spliced", refresh: bool = True) -> pd.DataFrame:
     """BTCUSDT daily open, high, low, close, volume (BTC), quote_volume (USDT); index = UTC day.
 
-    market "spot" (2017-08-17 on), "usdm" (USDT-M perpetual, 2019-09-08 on; identical to the vendor perps
+    market "spot" (2017-08-17 on), "usdm" (USDT-M perpetual, 2019-09-08 on; identical to the hourly perps
     file), or "spliced": perpetual prices from its first day, spot prices before (median gap 0.05 %), and
     volume from spot throughout (the perpetual's volume is ~10x larger, so splicing it would break volume ratios).
     """

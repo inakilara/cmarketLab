@@ -22,7 +22,7 @@ Market analysis based on perpetual futures data. Python 3.12, own venv: `.venv\S
 
 ## Data
 
-- Main dataset: `<data-dir>\binance-perps-1h\binance_perps_1h.parquet` (897 Binance USDT
+- Main dataset: `<data-dir>/binance-perps-1h/binance_perps_1h.parquet` (897 Binance USDT
   perps, hourly, 2021-09 → 2026-10; read its README for units). Read it in place with `cmarketlab.data.load_perps`,
   filtering symbols / fields / dates: the full table is about 1.4 GB in memory and RAM is 7.8 GB.
 - Derived data: `cache/` (git-ignored) or the analysis's `reports/`. Never write to `shared-data/`.
